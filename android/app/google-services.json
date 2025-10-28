@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "78855126414",
+    "project_id": "soruhanem-113af",
+    "storage_bucket": "soruhanem-113af.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:78855126414:android:2741f797c0c0a63ce1f8df",
+        "android_client_info": {
+          "package_name": "com.example.yoklama_uygulamasi"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "78855126414-6ga6aif5l92pr3t56k7puqvr9oetqmme.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.yoklama_uygulamasi",
+            "certificate_hash": "5278d4a054486cc7536339012fb2280251b8486b"
+          }
+        },
+        {
+          "client_id": "78855126414-9sd9dmd6cb54tbjd82pj7okjqe93fkt5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYEElTPN7nJGqQ-Vq1DcpsI0trCluJGgA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "78855126414-9sd9dmd6cb54tbjd82pj7okjqe93fkt5.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "78855126414-n1j7bnl7tue0nc8c2gou526tdsv7u1go.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.yoklamaUygulamasi"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
